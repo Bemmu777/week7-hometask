@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.container{
+    width: 75%;
+    font-size: 2rem;
+    border: 2px solid #911616;
+    margin: 0 auto;
+    height: 100vh;
+    position: relative;
+}
+.container div{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+
+.smartphone, .tablet, .laptop, .desktop {
+    display: none;
+}
+
+@media (max-width: 479px) {
+    .smartphone {
+        display: block;
+    }
+    .container {
+        background-color: #1fa1b3;
+        width: 100%;
+    }
+}
+
+
+@media (min-width: 480px) and (max-width: 767px) {
+    .tablet {
+        display: block;
+    }
+    .container {
+        background-color: #084750;
+        width: 100%;
+        color: aliceblue;
+    }
+}
+
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .laptop {
+        display: block;
+    }
+    .container {
+        background-color: #911616;
+        width: 100%;
+        color: white;
+    }
+}
+
+
+@media (min-width: 1024px) {
+    .desktop {
+        display: block;
+    }
+    .container {
+        background-color: #333;
+        width: 100%;
+        color: white;
+    } 
+}
+
+
+        
